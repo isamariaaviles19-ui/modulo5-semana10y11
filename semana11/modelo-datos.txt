@@ -1,0 +1,7 @@
+Entidad: Reporte
+Campos: id, tipo, descripción breve, fecha, estado
+Propósito: Guardar situaciones que reporta la comunidad.
+
+Entidad: Usuario
+Campos: id, nombre de usuario, rol, fecha de registro
+Propósito: Identificar participantes y controlar accesos.

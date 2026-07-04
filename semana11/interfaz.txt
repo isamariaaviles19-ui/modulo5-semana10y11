@@ -1,0 +1,5 @@
+- Formulario para crear un reporte: tipo, descripción y fecha.
+- Lista visible de todos los reportes registrados.
+- Botón para cambiar el estado de un reporte.
+- Contador de reportes por categoría.
+- No muestra datos personales, solo información general.

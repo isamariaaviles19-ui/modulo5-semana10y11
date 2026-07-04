@@ -1,0 +1,10 @@
+Tareas elegidas:
+1. Registrar incidencia
+2. Recibir alerta en Telegram
+
+¿Por qué? Son las funciones básicas para que el sistema reciba información y avise al equipo; sin ellas no hay flujo de trabajo.
+
+Definición de terminado:
+- Funciona correctamente en pruebas.
+- No contiene datos sensibles.
+- Se guardó y confirmó en Git.

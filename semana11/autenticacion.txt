@@ -1,0 +1,1 @@
+El login permite que el sistema reconozca a cada usuario antes de darle acceso. Las rutas protegidas evitan que cualquiera modifique registros internos. No se deben exponer contraseñas, documentos, direcciones ni claves. Esto protege tanto la plataforma como la privacidad de las personas.

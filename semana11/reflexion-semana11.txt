@@ -1,0 +1,2 @@
+Una plataforma ciudadana necesita base de datos para organizar la información de forma ordenada. La autenticación garantiza que solo personas autorizadas realicen cambios. Proteger datos es indispensable para respetar la privacidad. Así la comunidad confía más y participa activamente, haciendo la herramienta segura y útil.
+

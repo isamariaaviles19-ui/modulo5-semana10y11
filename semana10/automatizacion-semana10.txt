@@ -1,0 +1,4 @@
+Evento activador: Nuevo reporte registrado en la plataforma.
+Acción: Flujo en n8n que envía mensaje a un grupo de Telegram.
+Mensaje: "Nuevo reporte recibido. Revisar en el sistema."
+Información que NO se envía: nombres completos, cédula, dirección, teléfono, contraseñas o claves.	
